@@ -1,0 +1,3 @@
+### The spirit
+“We can judge our progress by the courage of our questions and the depth of our answers, our willingness to embrace what is true rather than what feels good.”
+― Carl Sagan (1934-1996)
