@@ -1,12 +1,7 @@
 ### The Open Project: Data and clarity for novel medical treatments
 
-### Vision
-Affordable and effective novel medical treatments discovered and developed based on all accessible, relevant data in a timely manner
+[Why should I care?](https://github.com/TheOpenProject/TOM/wiki/Why-is-this-important%3F)
 
-### Mission
-This mission of this group is to pioneer in translational modelling to 
-* Develop, validate and improve quantitative methods and tools for accurate experimental design
-* Enable robust decision making in drug discovery and development
 
 ### TRANSLATIONAL ONCOLOGY MODELLING (TOM)
 The TOM project specifically asks the following questions (Growth: Exchangeable with "response to treatments"):
