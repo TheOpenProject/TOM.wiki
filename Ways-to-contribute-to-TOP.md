@@ -21,7 +21,7 @@
 * Source new open data
 
 ### Do you like to code?
-* Automate project setup
+* Make codes run smoothly and faster across different platforms
 * Improve tooling and testing
 * Maintain the code so that it does not become obsolete
 
