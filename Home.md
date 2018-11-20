@@ -2,9 +2,6 @@
 
 * [Why should I care?](https://github.com/TheOpenProject/TOM/wiki/Why-is-this-important%3F)
 * [Vision & mission of the group](https://github.com/TheOpenProject/TOM/wiki/Vision-&-Mission-of-the-group)
+* [What are you doing?](https://github.com/TheOpenProject/TOM/wiki/What-are-you-doing%3F)
 
 
-
-### The spirit
-“We can judge our progress by the courage of our questions and the depth of our answers, our willingness to embrace what is true rather than what feels good.”
-― Carl Sagan (1934-1996)
