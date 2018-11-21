@@ -15,6 +15,7 @@
 * Clinical trial investigators
 
 ### Regulators
+* Regulatory bodies e.g. FDA, EMA
 * Regulatory sciences
 
 ### Media
