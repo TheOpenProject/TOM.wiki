@@ -26,4 +26,4 @@
 
 **Make changes, even small ones**
 * You don’t have to become a lifelong contributor to enjoy participating in TOP 
-* Have you ever seen a typo, and wished someone would fix it? Here, you can do just that.
+* Have you ever seen a typo, and wished someone would fix it? Here, you can do just that
