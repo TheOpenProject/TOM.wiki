@@ -6,6 +6,7 @@
 * Pharmacologists
 * Biologists: Yes!
 * Biomarker scientists
+* Precision medicine scientists
 * Medicinal chemists
 * Computational chemists
 
