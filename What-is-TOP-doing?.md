@@ -13,3 +13,9 @@ Translation 1. _in vitro_ efficacy <-> _in vivo_ efficacy
 Translation 2. _in vivo_ efficacy <-> clinical efficacy
 * How do clinical tumours respond?
 * Can _in vivo_ tumour models forecast clinical tumour responses?
+
+At the moment, we are trying to answer these 3 questions by analysing Novartis Mouse Clinical Trial data
+1. Which tumour growth rate laws can accurately recapitulate control PDX tumour growth?
+1. Which tumour growth rate laws can accurately predict control PDX tumour growth?
+1. Can we build a gene signature of control PDX tumour growth?
+* Data:https://www.nature.com/articles/nm.3954#supplementary-information
