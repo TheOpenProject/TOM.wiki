@@ -3,10 +3,10 @@
 * Bioinformaticians
 * Bio-statisticians
 * Data scientists
+* Translational scientists
 * Pharmacologists
 * Biologists: Yes!
 * Biomarker scientists
-* Precision medicine scientists
 * Medicinal chemists
 * Computational chemists
 
